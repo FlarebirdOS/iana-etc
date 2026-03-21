@@ -1,6 +1,6 @@
 pkgname=iana-etc
-pkgver=20251022
-pkgrel=3
+pkgver=20260310
+pkgrel=4
 pkgdesc="/etc/protocols and /etc/services provided by IANA"
 arch=('x86_64')
 url="https://www.iana.org/protocols"
@@ -10,7 +10,7 @@ backup=(
     etc/services
 )
 source=(https://github.com/Mic92/iana-etc/releases/download/${pkgver}/${pkgname}-${pkgver}.tar.gz)
-sha256sums=(4b944a355b326941a9ffb4461c98a746f148ec320449e919400467f8598c5479)
+sha256sums=(b4cec480429eaf02885b3c313c94eae9135ae89588064f300d6865e6f4c49d86)
 
 package() {
     cd ${pkgname}-${pkgver}
